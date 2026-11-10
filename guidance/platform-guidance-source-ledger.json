@@ -1,0 +1,34 @@
+{
+  "reviewedOn": "2026-10-27",
+  "scope": "Nontechnical platform posting guidance. No tax rules, queue states, company approvals or ads changed.",
+  "sources": [
+    {
+      "title": "Meta · Rewarding Original Creators on Facebook",
+      "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+      "use": "Original creation is prioritized; duplicate work and superficial third-party edits may be deprioritized. No distribution guarantee inferred."
+    },
+    {
+      "title": "Meta · Instagram Best Practices education hub",
+      "url": "https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/",
+      "use": "Personalized guidance in the Instagram professional dashboard; use the actual account and availability."
+    },
+    {
+      "title": "LinkedIn · Page content analytics",
+      "url": "https://www.linkedin.com/help/lms/answer/a564051/content-analytics-for-your-linkedin",
+      "use": "Estimated impressions and members reached; click definition; some metrics may take 48 hours, reactions/comments real time. Separate reporting surfaces and paid/organic results."
+    },
+    {
+      "title": "LinkedIn · Image alternative text",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a519856/adding-alternative-text-to-images-for-accessibility?lang=en",
+      "use": "Review and supply descriptive alternative text for supported image posts; auto-generated text may need correction."
+    }
+  ],
+  "verificationLimits": [
+    "Some Meta Help and Transparency pages were inaccessible; no new account-status diagnosis or unverified posting limit was added."
+  ],
+  "notClaimed": [
+    "A newly announced policy change today",
+    "Guaranteed reach",
+    "Mada account results"
+  ]
+}

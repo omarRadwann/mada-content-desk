@@ -1,11 +1,23 @@
 # Mada Content Desk
 
-Public desk: https://mada-content-desk.tokamradwan.chatgpt.site
+Use the [live Content Desk](https://mada-content-desk.tokamradwan.chatgpt.site/) for the current queue, article destinations, downloads and approval records.
 
-Six content topics, including the standalone VAT-inclusive carousel for the one pre-launch post. Current campaign visuals, Arabic captions, publishing lessons, replies, results and brief worksheets, and Google Ads training with cropped account screenshots.
+## Repository status · 10 November 2026
 
-All other campaigns remain on hold until the main website is ready. No automated posting, ad delivery or shared editing backend. CEO approval is not assumed. Old visual archives have been removed from the public desk; local history is retained separately.
+The live Desk is version 30. The older application files in this repository predate that release; they are retained as history and are **not a complete deployable copy of the current Desk**. Do not deploy this older root over the live site or use it to decide which posts are ready.
 
-The repository root is the static website. index.html loads data.js, app.js, academy.js and ads-guide.js. Changes become visible when redeployed. Never add credentials, private account exports or customer documents.
+The `guidance/` directory now contains the current nontechnical posting guidance and an exact copy of the live guidance module and its source ledger. The module is a reference copy of an integrated application script, not a standalone application or a replacement for the older root files. This maintenance commit does not migrate the current queue or media library.
 
-The mission calendar now includes 20 owner-assigned tasks with dependencies and completion checks. Personal progress stays in the current browser and can be exported; it is not team approval. Competitor evidence covers four accessible company pages with explicit scope limits. The Google Ads lab contains an interactive journey, hypothetical budget arithmetic and training queries; it never changes ad accounts. The reach laboratory includes hook examples, storyboards and controlled experiment briefs.
+- [Posting guide](guidance/POSTING-GUIDE.md): practical distribution, accessibility and measurement instructions.
+- [Live guidance module](guidance/current-guides.js): byte-identical to the served module checked on 10 November.
+- [Live source ledger](guidance/platform-guidance-source-ledger.json): byte-identical to the served ledger; its original review date is preserved.
+- [Review evidence and limits](guidance/REVIEW-2026-11-10.md).
+- [Earlier repository README](archive/repository-readme-2026-09-08.md): preserved historical description, not current publishing instructions.
+
+## Maintenance boundaries
+
+Check official platform guidance for material changes before changing public instructions. Keep formats and actual account options separate from reach predictions. Do not infer restrictions from one weak post, website visits from generic clicks, or clients from views.
+
+Preserve assets, archives, exact article destinations, pending CEO reviews and evidence of publication. Never fabricate analytics, posting times, approvals, post URLs or growth guarantees. Technical tax changes require official sources and CEO review. Keep credentials, private analytics and client information out of this public repository.
+
+No social posts, ads, spending, invitations or messages were created by this maintenance update.
