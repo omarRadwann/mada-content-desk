@@ -1,6 +1,6 @@
 # Mada · posting guidance
 
-Reviewed against accessible official sources on 10 November 2026. This is a readable companion to the existing live Desk guidance, not a newly announced platform policy. Use the live Desk for the current files and campaign records.
+Reviewed against accessible official sources on 17 November 2026. This is a readable companion to the existing live Desk guidance, not a newly announced platform policy. Use the live Desk for the current files and campaign records.
 
 ## Choose the correct files and link
 
