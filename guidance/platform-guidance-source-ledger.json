@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-10-27",
+  "reviewedOn": "2026-11-24",
   "scope": "Nontechnical platform posting guidance. No tax rules, queue states, company approvals or ads changed.",
   "sources": [
     {
@@ -21,10 +21,36 @@
       "title": "LinkedIn · Image alternative text",
       "url": "https://www.linkedin.com/help/linkedin/answer/a519856/adding-alternative-text-to-images-for-accessibility?lang=en",
       "use": "Review and supply descriptive alternative text for supported image posts; auto-generated text may need correction."
+    },
+    {
+      "title": "Meta · Instagram recommendations and Account Status",
+      "url": "https://about.fb.com/ltam/news/2024/05/ayudando-a-los-creadores-a-encontrar-nuevas-audiencias/",
+      "use": "Use the notice in the actual account to identify recommendation eligibility issues and the available review path."
+    },
+    {
+      "title": "Meta · Recommendation Guidelines",
+      "url": "https://about.fb.com/news/2020/08/recommendation-guidelines/",
+      "use": "Recommendation eligibility defines what may be recommended. Reach depends on distribution."
+    },
+    {
+      "title": "LinkedIn · Supported media file types",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a564111",
+      "use": "PDF uploads are supported. The complete PDF remains the document format for multi-slide Mada packs."
+    },
+    {
+      "title": "LinkedIn · Share videos",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a7174587",
+      "use": "Supported composers offer a supplied video caption file as an option alongside automatic captions."
+    },
+    {
+      "title": "LinkedIn · Auto captions for videos",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1327025",
+      "use": "Arabic is listed; automatic captions can be held for review. On scheduled videos the generated captions are ready for review after publication."
     }
   ],
   "verificationLimits": [
-    "Some Meta Help and Transparency pages were inaccessible; no new account-status diagnosis or unverified posting limit was added."
+    "Some Instagram Help Center pages returned HTTP 429. Public Meta newsroom sources supported the Account Status guidance. Mada account settings, analytics and composer availability were not inspected.",
+    "The November recommendations notice applies to India; no Saudi distribution change was inferred."
   ],
   "notClaimed": [
     "A newly announced policy change today",
