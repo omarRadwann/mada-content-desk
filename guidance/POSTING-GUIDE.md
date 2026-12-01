@@ -1,12 +1,12 @@
 # Mada · posting guidance
 
-Reviewed against accessible official sources on 24 November 2026. This is a readable companion to the existing live Desk guidance, not a newly announced platform policy. Use the live Desk for the current files and campaign records.
+Reviewed against accessible official sources on 1 December 2026. This is a readable companion to the existing live Desk guidance, not a newly announced platform policy. Use the live Desk for the current files and campaign records.
 
 ## Choose the correct files and link
 
 - Use the matching platform copy and every numbered image in the selected pack. Match the pack’s page count, then review the actual publishing preview for Arabic reading order, cropping and readable scope notes.
 - For a LinkedIn document post, use the complete document in the pack. If a pack has a single-image format, use its matching image and caption.
-- Do not assume an Instagram feed-caption URL is clickable. Use the verified profile route or Story link option available in the account. Test the exact short link and its final article before posting; never invent a destination or reuse another topic's alias.
+- Use an Instagram profile link or Story link sticker with the article’s label. Tap the exact short link as a visitor and confirm that it opens the intended article. Use a direct feed link only if the account offers it and visitors can tap it. Meta says feature availability varies by account, app and region. [Meta’s feature availability guidance](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/)
 - Keep the lesson useful without requiring a click. Current tax applicability and CEO review remain separate from editorial preparation.
 
 These are Mada workflow instructions, not claims that one format earns a fixed reach advantage.
@@ -26,6 +26,8 @@ Add descriptive alternative text to images where the platform supports it. Expla
 For narrated video, check Arabic wording, numbers, terms and timing against the final audio. LinkedIn lists Arabic for automatic captions. Choose review before viewers see generated captions. For scheduled posts, LinkedIn makes generated captions available for review after the video goes live. If captions are needed at launch, use a reviewed caption file where the composer supports it or a version with readable captions in the video. [Video caption upload](https://www.linkedin.com/help/linkedin/answer/a7174587) · [Auto-caption review and scheduling](https://www.linkedin.com/help/linkedin/answer/a1327025)
 
 ## Read the right results
+
+Check the average watch time in Instagram Reels Insights when available. Compare Reels of similar length using the same time since publishing. Total watch time includes replays. Keep measured article visits from tagged links separate. [Meta’s Reels watch-time guidance](https://about.fb.com/news/2023/04/instagram-reels-trending-audio-and-gifts-updates/)
 
 LinkedIn Page impressions and members reached are estimates. Page clicks can include clicks on the content, company name or logo; they are not all visits to an article. Some Page metrics can take 48 hours to appear, while reactions and comments appear in real time. Boosted-post results on the Page and in Campaign Manager may cover different placements and views. [LinkedIn Page content analytics](https://www.linkedin.com/help/lms/answer/a564051/content-analytics-for-your-linkedin)
 

@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-24",
+  "reviewedOn": "2026-12-01",
   "scope": "Nontechnical platform posting guidance. No tax rules, queue states, company approvals or ads changed.",
   "sources": [
     {
@@ -46,10 +46,20 @@
       "title": "LinkedIn · Auto captions for videos",
       "url": "https://www.linkedin.com/help/linkedin/answer/a1327025",
       "use": "Arabic is listed; automatic captions can be held for review. On scheduled videos the generated captions are ready for review after publication."
+    },
+    {
+      "title": "Meta · Organic post-link feature availability",
+      "url": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
+      "use": "Meta describes organic post and Reel links among plan features that may vary by account, app and region. Verify any link as a visitor before using it."
+    },
+    {
+      "title": "Meta · Reels watch-time insights",
+      "url": "https://about.fb.com/news/2023/04/instagram-reels-trending-audio-and-gifts-updates/",
+      "use": "Review average watch time for comparable Reels when shown. Total watch time includes replay time. Track tagged article visits separately."
     }
   ],
   "verificationLimits": [
-    "Some Instagram Help Center pages returned HTTP 429. Public Meta newsroom sources supported the Account Status guidance. Mada account settings, analytics and composer availability were not inspected.",
+    "Some Instagram Help Center pages required sign-in or returned HTTP 429. Meta’s newsroom supplies the public evidence for link availability and watch time. Mada’s account features, notices and analytics were not inspected.",
     "The November recommendations notice applies to India; no Saudi distribution change was inferred."
   ],
   "notClaimed": [
